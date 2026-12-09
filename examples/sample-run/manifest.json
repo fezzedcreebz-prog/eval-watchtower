@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "sha256",
+  "dataset": "dataset",
+  "fileCount": 1,
+  "totalBytes": 900,
+  "files": {
+    "demo-suite-a.jsonl": "53d0fb28c72466b89d2e0ae3f8f641076e367fa590573a34ebc6adbc43a984a1"
+  },
+  "generatedAt": "2026-12-09T05:56:24.961Z"
+}

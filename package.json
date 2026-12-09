@@ -1,0 +1,44 @@
+{
+  "name": "eval-watchtower",
+  "version": "0.1.0",
+  "description": "Zero-dependency LLM batch evaluation ledger, read-only watchdog, completeness QC gate, and red-teamed Agent Skill",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "ci": "node scripts/ci-check.mjs",
+    "test": "node tests/fault-injection.mjs",
+    "test:core": "node tests/fault-injection.mjs",
+    "test:extreme": "node tests/extreme-stress.mjs",
+    "test:extreme2": "node tests/extreme-stress-round2.mjs",
+    "test:file": "node tests/file-stress.mjs",
+    "test:all": "node tests/fault-injection.mjs && node tests/extreme-stress.mjs && node tests/extreme-stress-round2.mjs && node tests/file-stress.mjs",
+    "demo": "node src/cli.mjs demo",
+    "inspect:sample": "node src/cli.mjs inspect --dir examples/sample-run",
+    "freeze:sample": "node src/cli.mjs freeze --dataset examples/sample-run/dataset --out examples/sample-run/manifest.json",
+    "audit": "node src/cli.mjs audit"
+  },
+  "keywords": [
+    "llm-evaluation",
+    "benchmark",
+    "watchdog",
+    "quality-gate",
+    "fault-injection",
+    "atomic-write",
+    "agent-skill",
+    "zero-dependency"
+  ],
+  "files": [
+    "src",
+    "scripts",
+    "tests",
+    "examples",
+    "skills",
+    "docs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ]
+}

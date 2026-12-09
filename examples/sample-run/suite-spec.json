@@ -1,0 +1,16 @@
+{
+  "suites": [
+    {
+      "suite": "demo-suite-a",
+      "itemIds": [
+        "item-001",
+        "item-002",
+        "item-003",
+        "item-004",
+        "item-005",
+        "item-006"
+      ],
+      "rounds": 2
+    }
+  ]
+}

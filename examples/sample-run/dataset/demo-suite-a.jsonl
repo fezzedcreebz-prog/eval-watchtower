@@ -1,0 +1,6 @@
+{"suite":"demo-suite-a","itemId":"item-001","prompt":"计算 6 × 7 的结果，并把最终答案放进 <answer> 标签。","referenceAnswer":"42"}
+{"suite":"demo-suite-a","itemId":"item-002","prompt":"以下哪一项是可再生能源？A. 煤炭 B. 太阳能 C. 天然气 D. 汽油","referenceAnswer":"B"}
+{"suite":"demo-suite-a","itemId":"item-003","prompt":"把 2/5 写成小数。","referenceAnswer":"0.4"}
+{"suite":"demo-suite-a","itemId":"item-004","prompt":"用一句话解释什么是幂等操作。","referenceAnswer":"同一操作重复执行多次，结果与执行一次相同。"}
+{"suite":"demo-suite-a","itemId":"item-005","prompt":"一个长方形长 8 厘米、宽 3 厘米，面积是多少平方厘米？","referenceAnswer":"24"}
+{"suite":"demo-suite-a","itemId":"item-006","prompt":"判断：所有质数都是奇数。","referenceAnswer":"错误（2 是质数且为偶数）"}

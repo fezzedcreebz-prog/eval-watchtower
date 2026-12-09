@@ -1,0 +1,11 @@
+{
+  "temperature": 0.2,
+  "top_p": 1,
+  "max_tokens": 8192,
+  "web_search": true,
+  "seed": 20260115,
+  "judge": {
+    "model": "judge-demo-v2",
+    "temperature": 0
+  }
+}

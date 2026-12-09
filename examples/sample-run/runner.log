@@ -1,0 +1,19 @@
+[runner] 00:00:00 boot version=demo-runner/1.4.2 mode=offline region=demo
+[freeze] 00:00:01 verify dataset=demo-suite-a.jsonl files=1 algorithm=sha256
+[freeze] 00:00:01 pass manifest=demo-sample-2026-01-20
+[config] 00:00:02 defaults loaded temperature=0 max_tokens=4096 n=1
+[config] 00:00:02 diff temperature 0 -> 0.2
+[config] 00:00:02 diff max_tokens 4096 -> 8192
+[config] 00:00:02 diff web_search false -> true
+[config] 00:00:02 added seed=20260115
+[runner] 00:00:03 round 1 start items=6
+[runner] 00:02:03 round 1 done scored=5 format_error_zero=1
+[runner] 00:02:10 round 2 start items=6
+[watchdog] 00:03:00 tick tasks=12 running=0 alerts=0 safe_to_share=true
+[runner] 00:04:10 round 2 done scored=5 format_error_zero=1
+[judge] 00:04:20 judge version=judge-demo/1.2.0 pending=0
+[qc] 00:05:00 completeness expected=12 present=12
+[qc] 00:05:00 S1=0.750000 S2=0.583333
+[qc] 00:05:00 avg@2=0.666667 recompute=consistent
+[qc] 00:05:00 pass can_publish=true
+[runner] 00:05:01 shutdown clean exit=0
