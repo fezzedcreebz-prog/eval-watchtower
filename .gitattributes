@@ -1,0 +1,9 @@
+# Ensure consistent LF line endings across Linux, macOS, and Windows
+# so SHA-256 dataset freeze manifests match byte-for-byte on every OS.
+* text=auto eol=lf
+examples/** text eol=lf
+*.jsonl text eol=lf
+*.json text eol=lf
+*.mjs text eol=lf
+*.md text eol=lf
+*.yml text eol=lf

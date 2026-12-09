@@ -20,7 +20,7 @@
 import { spawn, spawnSync } from 'node:child_process';
 import {
   appendFileSync,
-  cpSync,
+  copyFileSync,
   existsSync,
   mkdirSync,
   mkdtempSync,
@@ -156,9 +156,22 @@ function readJson(filePath) {
   return JSON.parse(readFileSync(filePath, 'utf8'));
 }
 
+function copyDirRecursive(src, dst) {
+  mkdirSync(dst, { recursive: true });
+  for (const entry of readdirSync(src, { withFileTypes: true })) {
+    const srcPath = join(src, entry.name);
+    const dstPath = join(dst, entry.name);
+    if (entry.isDirectory()) {
+      copyDirRecursive(srcPath, dstPath);
+    } else if (entry.isFile()) {
+      copyFileSync(srcPath, dstPath);
+    }
+  }
+}
+
 function copySample(name, sandbox) {
   const target = join(sandbox, name);
-  cpSync(SAMPLE, target, { recursive: true, force: true });
+  copyDirRecursive(SAMPLE, target);
   return target;
 }
 
@@ -552,7 +565,7 @@ for (let index = 0; index < Number(count); index += 1) {
   const unicodeRoot = join(sandbox, '中文 空格 目录');
   const unicodeRun = join(unicodeRoot, '评测 运行 2026');
   mkdirSync(unicodeRoot, { recursive: true });
-  cpSync(SAMPLE, unicodeRun, { recursive: true });
+  copyDirRecursive(SAMPLE, unicodeRun);
 
   const unicodeFreeze = runCli([
     'freeze',
